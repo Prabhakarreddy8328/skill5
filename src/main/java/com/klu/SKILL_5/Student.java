@@ -6,23 +6,19 @@ import org.springframework.stereotype.Component;
 @Component
 public class Student {
 
-    private int id;
-    private String name;
-    private String gender;
+    private int id = 101;
+    private String name = "Prabhakar";
+    private String gender = "Male";
 
     @Autowired
     private Certification certification;
 
-    public Student() {
-        this.id = 30641;
-        this.name = "BHANU";
-        this.gender = "Male";
-    }
+    public void displayStudent() {
+        System.out.println("Student ID: " + id);
+        System.out.println("Name: " + name);
+        System.out.println("Gender: " + gender);
 
-    public void displayDetails() {
-        System.out.println("Student ID   : " + id);
-        System.out.println("Name         : " + name);
-        System.out.println("Gender       : " + gender);
-        System.out.println("Certification: " + certification);
+        System.out.println("---- Certification Details ----");
+        certification.displayCertification();
     }
 }

@@ -5,13 +5,12 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 
 public class App {
 
-    @SuppressWarnings("resource")
-	public static void main(String[] args) {
+    public static void main(String[] args) {
 
         ApplicationContext context =
                 new AnnotationConfigApplicationContext(AppConfig.class);
 
         Student student = context.getBean(Student.class);
-        student.displayDetails();
+        student.displayStudent();
     }
 }

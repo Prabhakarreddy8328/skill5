@@ -5,20 +5,13 @@ import org.springframework.stereotype.Component;
 @Component
 public class Certification {
 
-    private int id;
-    private String name;
-    private String dateOfCompletion;
+    private int id = 501;
+    private String name = "Spring Certification";
+    private String dateOfCompletion = "10-02-2026";
 
-    public Certification() {
-        this.id = 101;
-        this.name = "Full Stack Development";
-        this.dateOfCompletion = "15-01-2026";
-    }
-
-    @Override
-    public String toString() {
-        return "Certification [id=" + id +
-               ", name=" + name +
-               ", dateOfCompletion=" + dateOfCompletion + "]";
+    public void displayCertification() {
+        System.out.println("Certification ID: " + id);
+        System.out.println("Certification Name: " + name);
+        System.out.println("Completion Date: " + dateOfCompletion);
     }
 }

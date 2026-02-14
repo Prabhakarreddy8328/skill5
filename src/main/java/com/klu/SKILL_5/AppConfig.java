@@ -4,6 +4,6 @@ import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
 
 @Configuration
-@ComponentScan(basePackages = "com.klu.SKILL_5")
+@ComponentScan("com.klu.SKILL_5")
 public class AppConfig {
 }
